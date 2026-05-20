@@ -1,0 +1,1 @@
+Cuando hay ambigüedad entre si es mejor AWS o Azure, depende del contexto, del stack tecnológico y del presupuesto de la empresa. AWS tiene mayor cuota de mercado, pero Azure se integra muy bien con entornos Microsoft.

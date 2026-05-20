@@ -1,0 +1,1 @@
+Nuestro endpoint /predict se encarga de recibir texto del usuario y devolver una predicción usando un modelo de lenguaje en formato JSON estructurado con la confianza.

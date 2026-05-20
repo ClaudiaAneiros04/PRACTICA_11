@@ -1,0 +1,1 @@
+El servidor requiere Python 3.10+, FastAPI y Pydantic. Para el motor de inferencia usa Ollama con el modelo gemma2:2b.

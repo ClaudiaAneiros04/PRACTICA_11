@@ -1,0 +1,1 @@
+Para depurar un error 500 en una API, sigue estos 3 pasos: 1. Revisa los logs del servidor para ver el stack trace. 2. Verifica la configuración de base de datos y variables de entorno. 3. Reproduce el error usando un cliente HTTP como curl o Postman.

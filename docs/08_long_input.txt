@@ -1,0 +1,1 @@
+El sistema puede procesar párrafos largos. El límite recomendado es de 1000 palabras para mantener una latencia baja y asegurar una buena calidad de respuesta.

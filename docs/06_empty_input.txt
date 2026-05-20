@@ -1,0 +1,1 @@
+Si se proporciona una entrada vacía al sistema, este debe devolver un error de validación 422 Unprocessable Entity indicando que el campo input no puede estar vacío.

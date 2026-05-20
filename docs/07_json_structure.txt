@@ -1,0 +1,1 @@
+El formato JSON devuelto debe incluir las claves ok, data, answer, confidence, actions y error. Un JSON lleva { } y requiere comillas dobles para las claves.
